@@ -49,11 +49,19 @@ Alongside dual-format capture, Veyra includes advanced photo and video controls,
 
 ### Settings & Customization
 
-<p align="center">
-  <img src="assets/settings-1.png" width="220" alt="Veyra settings screenshot 1" />
-  <img src="assets/settings-2.png" width="220" alt="Veyra settings screenshot 2" />
-  <img src="assets/settings-3.png" width="220" alt="Veyra settings screenshot 3" />
-</p>
+<table>
+  <tr>
+    <td align="center">
+      <img src="assets/settings-1.png" width="250">
+    </td>
+    <td align="center">
+      <img src="assets/settings-2.png" width="250">
+    </td>
+    <td align="center">
+      <img src="assets/settings-3.png" width="250">
+    </td>
+  </tr>
+</table>
 
 <p align="center"><sub>Settings screens — add your three actual settings screenshots to the assets/screenshots folder.</sub></p>
 
