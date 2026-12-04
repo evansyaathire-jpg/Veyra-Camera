@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/icon/veyra-icon.png" width="112" alt="Veyra app icon" />
+  <img src="assets/veyra-icon.png" width="112" alt="Veyra app icon" />
 </p>
 
 <h1 align="center">VEYRA</h1>
@@ -42,20 +42,28 @@ Alongside dual-format capture, Veyra includes advanced photo and video controls,
 ### Camera Interface
 
 <p align="center">
-  <img src="assets/screenshots/camera-interface.jpg" width="280" alt="Veyra camera interface" />
+  <img src="assets/camera-interface.jpg" width="280" alt="Veyra camera interface" />
 </p>
 
 <p align="center"><sub>Main camera interface</sub></p>
 
 ### Settings & Customization
 
-<p align="center">
-  <img src="assets/screenshots/settings-1.png" width="220" alt="Veyra settings screenshot 1" />
-  <img src="assets/screenshots/settings-2.png" width="220" alt="Veyra settings screenshot 2" />
-  <img src="assets/screenshots/settings-3.png" width="220" alt="Veyra settings screenshot 3" />
-</p>
+<table>
+  <tr>
+    <td align="center">
+      <img src="assets/settings-1.png" width="250">
+    </td>
+    <td align="center">
+      <img src="assets/settings-2.png" width="250">
+    </td>
+    <td align="center">
+      <img src="assets/settings-3.png" width="250">
+    </td>
+  </tr>
+</table>
 
-<p align="center"><sub>Settings screens — add your three actual settings screenshots to the assets/screenshots folder.</sub></p>
+<p align="center"><sub>Settings & Customization.</sub></p>
 
 ---
 
